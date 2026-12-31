@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b25">
+<title>Happy New Year 2027</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#070b25;color:#fff;font-family:system-ui,Arial,sans-serif;min-height:100vh;overflow:hidden}
+.stage{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 85%,#5b286c 0,#18234d 35%,#070b25 78%)}
+.stars{position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ffd98b 1px,transparent 1.5px);background-size:73px 73px,113px 113px;background-position:0 0,35px 42px;opacity:.55;animation:twinkle 2s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.95}}
+.city{position:absolute;bottom:0;left:0;width:100%;height:25%;background:linear-gradient(0deg,#090d24 0 18%,transparent 18%);opacity:.9}
+.city:before{content:"";position:absolute;bottom:15%;left:0;width:100%;height:80%;background:linear-gradient(90deg,transparent 0 2%,#101a38 2% 5%,transparent 5% 7%,#182449 7% 10%,transparent 10% 13%,#101a38 13% 17%,transparent 17% 20%,#1b2850 20% 23%,transparent 23% 26%,#101a38 26% 30%,transparent 30% 34%,#1b2850 34% 38%,transparent 38% 42%,#101a38 42% 46%,transparent 46% 49%,#1b2850 49% 53%,transparent 53% 57%,#101a38 57% 61%,transparent 61% 65%,#1b2850 65% 69%,transparent 69% 73%,#101a38 73% 77%,transparent 77% 81%,#1b2850 81% 85%,transparent 85% 89%,#101a38 89% 94%,transparent 94%);clip-path:polygon(0 55%,5% 55%,5% 20%,10% 20%,10% 45%,15% 45%,15% 8%,19% 8%,19% 55%,25% 55%,25% 32%,29% 32%,29% 55%,35% 55%,35% 0,39% 0,39% 55%,45% 55%,45% 25%,49% 25%,49% 55%,56% 55%,56% 12%,60% 12%,60% 55%,67% 55%,67% 30%,72% 30%,72% 55%,78% 55%,78% 5%,82% 5%,82% 55%,89% 55%,89% 22%,94% 22%,94% 55%,100% 55%,100% 100%,0 100%)}
+.scene{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;padding:24px;opacity:0;animation:scene 12s linear forwards}
+.scene h1{font-family:Georgia,serif;font-size:clamp(34px,8vw,76px);color:#ffe4a0;text-shadow:0 0 25px #ffad36;margin:10px 0}
+.scene p{font-size:clamp(14px,3vw,21px);letter-spacing:.12em;color:#fff4d6}
+.s1{animation-delay:0s}.s2{animation-delay:3s}.s3{animation-delay:6s}.s4{animation-delay:9s}
+@keyframes scene{0%,5%{opacity:0;transform:scale(.9)}12%,22%{opacity:1;transform:scale(1)}27%,100%{opacity:0;transform:scale(1.06)}}
+.firework{position:absolute;width:9px;height:9px;border-radius:50%;background:#ffd36d;box-shadow:0 0 12px 4px #ffc65d;animation:burst 2.5s ease-out infinite}
+.f1{top:22%;left:22%}.f2{top:30%;right:20%;animation-delay:.7s}.f3{top:48%;left:68%;animation-delay:1.3s}
+@keyframes burst{0%{box-shadow:0 0 0 0 #ffd36d;opacity:1}70%{box-shadow:0 -65px 0 -2px #ffd36d,56px -32px 0 -2px #ff78c8,56px 32px 0 -2px #7edcff,0 65px 0 -2px #ffd36d,-56px 32px 0 -2px #ff78c8,-56px -32px 0 -2px #7edcff;opacity:1}100%{opacity:0;transform:scale(.3)}}
+.final{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;padding:26px;background:radial-gradient(ellipse at 50% 40%,#4a1c65 0,#11153c 55%,#070b25 100%);opacity:0;animation:reveal .8s ease 12s forwards}
+@keyframes reveal{to{opacity:1}}
+.final .small{letter-spacing:.3em;color:#ffe4a0;font-size:12px}.final h1{font:clamp(36px,9vw,74px) Georgia,serif;color:#ffe0a0;text-shadow:0 0 28px #ffb84d;margin:16px 0 0}.year{font-size:clamp(70px,18vw,130px);font-weight:900;line-height:1;color:#fff;text-shadow:0 0 30px #ffbd55}.final p{max-width:470px;line-height:1.65;color:#f4eafa;font-size:clamp(15px,3.5vw,20px)}.ribbon{margin:10px 0 22px;padding:10px 30px;border:1px solid #ffd978;border-radius:30px;color:#ffd978}
+button{border:0;border-radius:30px;background:linear-gradient(90deg,#ffe49a,#ffb6d6);color:#24143b;font-weight:800;font-size:16px;padding:13px 24px;margin:5px;cursor:pointer}.ad{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:min(92%,480px);min-height:48px;border:1px dashed #ffffff50;border-radius:9px;color:#c9c3db;font-size:11px;display:grid;place-items:center;background:#080c28a8;padding:7px;z-index:5}
+</style></head><body>
+<main class="stage">
+<div class="ad">Advertisement space — ads can be added after ad-network approval</div>
+<div class="stars"></div><div class="city"></div>
+<div class="firework f1"></div><div class="firework f2"></div><div class="firework f3"></div>
+<section class="scene s1"><p>A NEW BEGINNING</p><h1>✨ A night of wonder ✨</h1></section>
+<section class="scene s2"><p>LET THE LIGHTS SHINE</p><h1>🎆 Celebrate every moment 🎆</h1></section>
+<section class="scene s3"><p>NEW DREAMS • NEW HOPES</p><h1>Make it unforgettable</h1></section>
+<section class="scene s4"><p>THE COUNTDOWN IS OVER</p><h1>Here comes a new year…</h1></section>
+<section class="final" id="final">
+<div class="small">WISHING YOU AND YOUR FAMILY</div>
+<h1>Happy New Year</h1><div class="year">2027</div>
+<p>May this New Year bring peace, happiness, good health and success to you and your family.</p>
+<div class="ribbon">✦ Best Wishes! ✦</div>
+<div><button id="share">Share greeting</button><button id="replay">Play again</button></div>
+</section></main>
+<script>
+document.getElementById('share').onclick=async()=>{let d={title:'Happy New Year 2027',text:'May 2027 bring you happiness and success!',url:location.href};try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(location.href);alert('Link copied. Share it on WhatsApp!')}}catch(e){}};
+document.getElementById('replay').onclick=()=>location.reload();
+</script></body></html>
